@@ -1,0 +1,2 @@
+# Definition
+- A project management methodology focused on iterative development, team collaboration, and customer feedback. Emphasizes flexibility, continuous improvement, and delivering working software in short cycles.
